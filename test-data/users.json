@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "email": "uat_tester",
+    "password": "ww-c2sFR72eGmvBI"
+  },
+  "invalidUser": {
+    "email": "invalid_user@example.com",
+    "password": "invalidPassword123!"
+  }
+}

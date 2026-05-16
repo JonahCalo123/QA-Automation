@@ -1,0 +1,11 @@
+Tests cases:
+1. Login with valid credentials
+2. Login with invalid credentials
+3. Login with valid credentials and MFA
+4. Login with valid credentials and MFA and welcome tour
+5. Login with valid credentials and MFA and welcome tour and dashboard
+6. Login with valid credentials and MFA and welcome tour and dashboard and logout
+7. Login with valid credentials and MFA and welcome tour and dashboard and logout and login again
+8. Login with valid credentials and MFA and welcome tour and dashboard and logout and login again and logout
+9. Login with valid credentials and MFA and welcome tour and dashboard and logout and login again and logout and login again
+10. Login with valid credentials and MFA and welcome tour and dashboard and logout and login again and logout and login again and logout
